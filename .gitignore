@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.ipa
+*.dSYM/
+*.dSYM.zip
+.DS_Store

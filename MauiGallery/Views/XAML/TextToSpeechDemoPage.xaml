@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGallery.Views.XAML.TextToSpeechDemoPage"
+             Title="Text to Speech">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto"
+              Style="{StaticResource DemoLayout}">
+            <VerticalStackLayout Style="{StaticResource DemoHeader}">
+                <Label Text="Device" Style="{StaticResource Eyebrow}" />
+                <Label Text="Text to Speech" Style="{StaticResource Title1}" SemanticProperties.HeadingLevel="Level1" />
+                <Label Text="Read text aloud with the system voices through TextToSpeech, with pitch, volume and language." Style="{StaticResource Lead}" />
+            </VerticalStackLayout>
+
+            <Border Grid.Row="1"
+                    Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout Spacing="14">
+                    <Editor x:Name="text"
+                            HeightRequest="110"
+                            Text="Hello from .NET MAUI. This sentence is read by the voice you pick below." />
+                    <Picker x:Name="locale"
+                            Title="Voice language" />
+                    <Label x:Name="pitchLabel" Text="Pitch 1.0" Style="{StaticResource BodySecondary}" />
+                    <Slider x:Name="pitch" Minimum="0.1" Maximum="2" Value="1" ValueChanged="OnPitchChanged" />
+                    <Label x:Name="volumeLabel" Text="Volume 100%" Style="{StaticResource BodySecondary}" />
+                    <Slider x:Name="volume" Minimum="0" Maximum="1" Value="1" ValueChanged="OnVolumeChanged" />
+                    <HorizontalStackLayout Spacing="12" HorizontalOptions="Center">
+                        <Button x:Name="speak" Text="Speak" Clicked="OnSpeak" />
+                        <Button x:Name="stop" Text="Stop" Style="{StaticResource TonalButton}" IsEnabled="False" Clicked="OnStop" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+    </ScrollView>
+</ContentPage>

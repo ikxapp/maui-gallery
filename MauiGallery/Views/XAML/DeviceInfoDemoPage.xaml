@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGallery.Views.XAML.DeviceInfoDemoPage"
+             Title="Device &amp; App Info">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+              RowSpacing="16"
+              Style="{StaticResource DemoLayout}">
+            <VerticalStackLayout Style="{StaticResource DemoHeader}">
+                <Label Text="Device" Style="{StaticResource Eyebrow}" />
+                <Label Text="Device &amp; App Info" Style="{StaticResource Title1}" SemanticProperties.HeadingLevel="Level1" />
+                <Label Text="Read the model, OS version, screen, battery and network state with DeviceInfo, AppInfo, DeviceDisplay, Battery and Connectivity." Style="{StaticResource Lead}" />
+            </VerticalStackLayout>
+
+            <Border Grid.Row="1" Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout x:Name="deviceRows" Spacing="10" />
+            </Border>
+            <Border Grid.Row="2" Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout x:Name="appRows" Spacing="10" />
+            </Border>
+            <Border Grid.Row="3" Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout x:Name="displayRows" Spacing="10" />
+            </Border>
+            <Border Grid.Row="4" Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout x:Name="powerRows" Spacing="10" />
+            </Border>
+        </Grid>
+    </ScrollView>
+</ContentPage>

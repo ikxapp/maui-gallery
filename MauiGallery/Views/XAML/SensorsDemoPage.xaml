@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGallery.Views.XAML.SensorsDemoPage"
+             Title="Sensors">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto,Auto"
+              RowSpacing="16"
+              Style="{StaticResource DemoLayout}">
+            <VerticalStackLayout Style="{StaticResource DemoHeader}">
+                <Label Text="Device" Style="{StaticResource Eyebrow}" />
+                <Label Text="Sensors" Style="{StaticResource Title1}" SemanticProperties.HeadingLevel="Level1" />
+                <Label Text="Tilt the phone to roll the ball. Accelerometer, Gyroscope and Compass report readings while the page is open." Style="{StaticResource Lead}" />
+            </VerticalStackLayout>
+
+            <Border Grid.Row="1" Style="{StaticResource DemoSurface}" Padding="0">
+                <AbsoluteLayout x:Name="field"
+                                HeightRequest="220"
+                                SizeChanged="OnFieldSizeChanged">
+                    <Ellipse x:Name="ball"
+                             WidthRequest="44"
+                             HeightRequest="44">
+                        <Ellipse.Fill>
+                            <SolidColorBrush Color="{StaticResource Violet}" />
+                        </Ellipse.Fill>
+                    </Ellipse>
+                </AbsoluteLayout>
+            </Border>
+
+            <Border Grid.Row="2" Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout x:Name="readings" Spacing="10" />
+            </Border>
+        </Grid>
+    </ScrollView>
+</ContentPage>

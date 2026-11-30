@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGallery.Views.XAML.PreferencesDemoPage"
+             Title="Preferences">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto"
+              Style="{StaticResource DemoLayout}">
+            <VerticalStackLayout Style="{StaticResource DemoHeader}">
+                <Label Text="Device" Style="{StaticResource Eyebrow}" />
+                <Label Text="Preferences" Style="{StaticResource Title1}" SemanticProperties.HeadingLevel="Level1" />
+                <Label Text="Save settings with Preferences and notes as a file in the app data directory. Quit and relaunch the app: everything is still here." Style="{StaticResource Lead}" />
+            </VerticalStackLayout>
+
+            <Border Grid.Row="1"
+                    Style="{StaticResource DemoSurface}">
+                <VerticalStackLayout Spacing="14">
+                    <Label x:Name="visits" Style="{StaticResource Value}" />
+                    <Entry x:Name="name"
+                           Placeholder="Your name"
+                           TextChanged="OnNameChanged" />
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Notifications" Style="{StaticResource Body}" VerticalOptions="Center" />
+                        <Switch x:Name="notifications" Grid.Column="1" Toggled="OnNotificationsToggled" />
+                    </Grid>
+                    <Label x:Name="fontSizeLabel" Style="{StaticResource BodySecondary}" />
+                    <Slider x:Name="fontSize" Minimum="12" Maximum="28" ValueChanged="OnFontSizeChanged" />
+                    <Editor x:Name="notes"
+                            Placeholder="Notes, saved to notes.txt"
+                            HeightRequest="100"
+                            TextChanged="OnNotesChanged" />
+                    <Button Text="Clear everything"
+                            Style="{StaticResource TonalButton}"
+                            Clicked="OnClear" />
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+    </ScrollView>
+</ContentPage>
