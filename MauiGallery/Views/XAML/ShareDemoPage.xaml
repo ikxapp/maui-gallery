@@ -16,7 +16,7 @@
                     Style="{StaticResource DemoSurface}">
                 <VerticalStackLayout Spacing="14">
                     <Entry x:Name="text"
-                           Text="https://github.com/kxbuild/maui-gallery"
+                           Text="https://github.com/ikxapp/maui-gallery"
                            ClearButtonVisibility="WhileEditing" />
                     <Button Text="Share text" Clicked="OnShareText" />
                     <Button Text="Share a file" Style="{StaticResource TonalButton}" Clicked="OnShareFile" />

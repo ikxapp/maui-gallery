@@ -5,7 +5,7 @@
 [English](README.md) · **简体中文**
 
 一个 iOS 应用里集中展示 53 个 .NET MAUI 示例：全部内置布局、控件、集合视图、图形和页面类型，Blazor Hybrid 与 WebView，以及设备 API（传感器、触感反馈、文字转语音、分享面板、剪贴板、偏好设置、定位）。<br/>
-用 C# 和 XAML 编写，基于 .NET 11。在 Windows 上用 [KXBuild](https://github.com/kxbuild/kxbuild) 即可编译、调试并热重载到 iPhone 上运行。
+用 C# 和 XAML 编写，基于 .NET 11。在 Windows 上用 [KXBuild](https://github.com/ikxapp/kxbuild) 即可编译、调试并热重载到 iPhone 上运行。
 
 <img src="docs/screenshots/home.png" width="280" alt=".NET MAUI Gallery 运行在 iPhone 上" />
 
@@ -34,14 +34,14 @@
 
 在 Windows 上准备好以下几项。
 
-1. 安装 KXBuild（[安装说明](https://github.com/kxbuild/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/kxbuild/kxbuild/blob/main/README_zh.md)。
+1. 安装 KXBuild（[安装说明](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)。
 2. 安装 [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) 和 MAUI iOS 工作负载：`dotnet workload install maui-ios`。
 3. 装好或升级 .NET SDK 后执行一次 `kxbuild doctor`，它会让 .NET 的 iOS 工作负载改用 KXBuild 编译和签名。
 
 然后用 USB 连上 iPhone：
 
 ```shell
-git clone https://github.com/kxbuild/maui-gallery.git
+git clone https://github.com/ikxapp/maui-gallery.git
 cd maui-gallery/MauiGallery
 
 # 列出已连接的 iPhone 及其 UDID
@@ -97,16 +97,16 @@ MauiGallery/
 
 ## 相关仓库
 
-- [**KXBuild**](https://github.com/kxbuild/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
-- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery)：15 个面向 iOS 17 的 SwiftUI 示例
-- [UIKit Gallery（Objective-C）](https://github.com/kxbuild/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
-- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
-- [React Native Gallery](https://github.com/kxbuild/react-native-gallery)：16 个 React Native 内置组件与 API 示例
-- [Expo Gallery](https://github.com/kxbuild/expo-gallery)：22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等
-- [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery)：21 个 Compose Multiplatform 示例，界面为共享的 Kotlin 代码
-- [Godot Gallery](https://github.com/kxbuild/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
-- [Unity Gallery](https://github.com/kxbuild/unity-gallery)：10 个 Unity 6 示例，导出为 iOS 工程
-- [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
+- [**KXBuild**](https://github.com/ikxapp/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
+- [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery)：15 个面向 iOS 17 的 SwiftUI 示例
+- [UIKit Gallery（Objective-C）](https://github.com/ikxapp/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
+- [Flutter Gallery](https://github.com/ikxapp/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
+- [React Native Gallery](https://github.com/ikxapp/react-native-gallery)：16 个 React Native 内置组件与 API 示例
+- [Expo Gallery](https://github.com/ikxapp/expo-gallery)：22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等
+- [Kotlin Multiplatform Gallery](https://github.com/ikxapp/kotlin-multiplatform-gallery)：21 个 Compose Multiplatform 示例，界面为共享的 Kotlin 代码
+- [Godot Gallery](https://github.com/ikxapp/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
+- [Unity Gallery](https://github.com/ikxapp/unity-gallery)：10 个 Unity 6 示例，导出为 iOS 工程
+- [KXBuild 应用模板](https://github.com/ikxapp/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
 
 ## 来源与许可证
 

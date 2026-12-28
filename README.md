@@ -5,7 +5,7 @@
 **English** · [简体中文](README_zh.md)
 
 53 .NET MAUI demos in one iOS app: every built-in layout, control, collection, shape and page type, Blazor Hybrid and WebView, plus device APIs (sensors, haptics, text to speech, share sheet, clipboard, preferences, geolocation).<br/>
-Written in C# and XAML on .NET 11. Build, debug and hot reload it on iPhone from Windows with [KXBuild](https://github.com/kxbuild/kxbuild).
+Written in C# and XAML on .NET 11. Build, debug and hot reload it on iPhone from Windows with [KXBuild](https://github.com/ikxapp/kxbuild).
 
 <img src="docs/screenshots/home.png" width="280" alt=".NET MAUI Gallery on iPhone" />
 
@@ -34,14 +34,14 @@ Built with .NET 11 and .NET MAUI 11.0.10. Targets iOS 15 and later.
 
 You need on Windows:
 
-1. KXBuild installed ([install guide](https://github.com/kxbuild/kxbuild#-install)) and [signing](https://github.com/kxbuild/kxbuild#-signing) set up.
+1. KXBuild installed ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
 2. The [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) and the MAUI iOS workload: `dotnet workload install maui-ios`.
 3. `kxbuild doctor` run once after installing or updating the .NET SDK. It sets the .NET iOS workload up to build and sign with KXBuild.
 
 Then, with the iPhone connected over USB:
 
 ```shell
-git clone https://github.com/kxbuild/maui-gallery.git
+git clone https://github.com/ikxapp/maui-gallery.git
 cd maui-gallery/MauiGallery
 
 # The connected iPhones and their UDIDs
@@ -97,16 +97,16 @@ To add a demo, add a page under `Views/XAML` and an entry to `ControlCatalog.Con
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/kxbuild/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
-- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery): 15 SwiftUI demos for iOS 17
-- [UIKit Gallery (Objective-C)](https://github.com/kxbuild/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
-- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
-- [React Native Gallery](https://github.com/kxbuild/react-native-gallery): 16 demos of React Native's built-in components and APIs
-- [Expo Gallery](https://github.com/kxbuild/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
-- [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery): 21 Compose Multiplatform demos with shared Kotlin UI
-- [Godot Gallery](https://github.com/kxbuild/godot-gallery): 10 Godot 4 demos exported to iOS
-- [Unity Gallery](https://github.com/kxbuild/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos for iOS 17
+- [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
+- [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
+- [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
+- [Expo Gallery](https://github.com/ikxapp/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
+- [Kotlin Multiplatform Gallery](https://github.com/ikxapp/kotlin-multiplatform-gallery): 21 Compose Multiplatform demos with shared Kotlin UI
+- [Godot Gallery](https://github.com/ikxapp/godot-gallery): 10 Godot 4 demos exported to iOS
+- [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
+- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
 
 ## Credits and license
 
