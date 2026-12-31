@@ -14,7 +14,7 @@
 		<ApplicationTitle>MAUI Gallery</ApplicationTitle>
 
 		<!-- App Identifier: change it to one your provisioning profile covers -->
-		<ApplicationId>com.kxbuild.mauigallery</ApplicationId>
+		<ApplicationId>com.kxapp.mauigallery</ApplicationId>
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
